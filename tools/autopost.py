@@ -1,7 +1,9 @@
 """Plutus Pinterest auto-poster (Pinterest API v5, standard library only).
 
-It posts every row of  Products/*/Marketing/Pinterest/Pinterest bulk upload.csv
-whose "Publish date" (UTC) has arrived, once. Run it every hour and new pins
+It posts every row of  Products/*/Marketing/Pinterest/Pinterest autopost queue.csv
+whose "Publish date" (UTC) has arrived, once. (A separate file from the CSVs
+uploaded by hand to Pinterest, so nothing is ever posted twice.) Build a queue
+with  pins_csv.py --out "...\Pinterest autopost queue.csv". Run it every hour and new pins
 go out on time with no manual work. Rows more than 2 days overdue are skipped,
 so old or already-uploaded pins are never re-posted.
 
@@ -178,7 +180,7 @@ def due_rows(now):
     if POSTED_LOG.exists():
         posted = {line.split("\t")[1] for line in POSTED_LOG.read_text(encoding="utf-8").splitlines() if "\t" in line}
     rows = []
-    for f in sorted(PRODUCTS.glob("*/Marketing/Pinterest/Pinterest bulk upload.csv")):
+    for f in sorted(PRODUCTS.glob("*/Marketing/Pinterest/Pinterest autopost queue.csv")):
         with f.open(encoding="utf-8", newline="") as fh:
             for r in csv.DictReader(fh):
                 when = r.get("Publish date", "").strip()
