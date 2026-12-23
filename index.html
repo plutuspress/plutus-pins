@@ -3,31 +3,83 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Plutus</title>
-<meta name="description" content="Plutus: premium guides and digital books. Made to be used.">
+<title>Plutus Books</title>
+<meta name="description" content="Plutus: calm, premium books. Large Print Word Search, Easy Spanish Stories and The Universal AI Cookbook.">
+<meta property="og:title" content="Plutus Books">
+<meta property="og:description" content="Calm, premium books that are a pleasure to use.">
+<meta property="og:image" content="https://plutuspress.github.io/plutus-pins/img/cover-word-search-vol1.jpg">
 <style>
-  :root { --ink:#1D1D1F; --body:#2C2C2E; --muted:#6E6E73; --soft:#F5F5F7; --gold:#B8975A; }
+  :root { --ink:#1D1D1F; --body:#2C2C2E; --muted:#6E6E73; --soft:#F5F5F7; --hair:#E5E5EA; --gold:#94702B;
+          --sand:#EFE4D4; --blush:#F2E2DA; --mist:#DDE5EE; --sage:#E0E8DA; }
   * { box-sizing:border-box; }
-  body { margin:0; background:#fff; color:var(--body); font:17px/1.6 "Segoe UI", Inter, system-ui, sans-serif; }
-  main { max-width:640px; margin:0 auto; padding:96px 24px 64px; }
-  h1 { color:var(--ink); font-weight:600; font-size:44px; letter-spacing:-0.02em; margin:0 0 8px; }
-  .tag { color:var(--gold); font-size:15px; letter-spacing:0.04em; margin:0 0 40px; }
-  p { margin:0 0 20px; }
+  body { margin:0; background:#fff; color:var(--body); font:17px/1.55 "Segoe UI", Inter, system-ui, sans-serif; }
+  main { max-width:560px; margin:0 auto; padding:56px 16px 48px; }
+  header { text-align:center; margin-bottom:36px; }
+  header img { width:76px; height:auto; }
+  .word { color:var(--gold); font-weight:700; letter-spacing:.32em; font-size:15px; margin:6px 0 10px; }
+  h1 { color:var(--ink); font-size:30px; letter-spacing:-.02em; line-height:1.15; margin:0 0 6px; }
+  .tag { color:var(--muted); margin:0; }
+  .book { display:flex; gap:18px; align-items:center; border-radius:22px; padding:18px; margin:0 0 16px; }
+  .book img { width:104px; height:auto; flex:none; border-radius:3px 6px 6px 3px; box-shadow:0 10px 22px rgba(0,0,0,.16); background:#fff; }
+  .book h2 { color:var(--ink); font-size:19px; line-height:1.25; margin:0 0 4px; }
+  .book p { margin:0 0 12px; font-size:15px; color:var(--body); }
+  .btns { display:flex; flex-wrap:wrap; gap:8px; }
+  .btn { display:inline-block; background:var(--ink); color:#fff; text-decoration:none; font-weight:600; font-size:15px;
+         padding:10px 16px; border-radius:999px; }
+  .btn.alt { background:#fff; color:var(--ink); box-shadow:inset 0 0 0 1.5px var(--ink); }
+  .btn:focus-visible { outline:3px solid var(--gold); outline-offset:3px; }
+  .free { text-align:center; border:2px solid var(--gold); border-radius:22px; padding:22px 18px; margin:28px 0 0; }
+  .free b { color:var(--gold); letter-spacing:.18em; font-size:13px; }
+  .free h2 { color:var(--ink); font-size:21px; margin:6px 0 12px; }
+  footer { color:var(--muted); font-size:14px; text-align:center; border-top:1px solid var(--hair); padding-top:18px; margin-top:40px; }
   a { color:var(--gold); }
-  .panel { background:var(--soft); border-radius:16px; padding:24px 28px; margin:40px 0; }
-  .panel h2 { color:var(--ink); font-size:18px; font-weight:600; margin:0 0 6px; }
-  footer { color:var(--muted); font-size:14px; border-top:1px solid #e5e5ea; padding-top:20px; margin-top:56px; }
+  @media (max-width:420px) { .book { gap:14px; padding:14px; } .book img { width:84px; } .book h2 { font-size:17px; } }
 </style>
 </head>
 <body>
 <main>
-  <h1>Plutus</h1>
-  <p class="tag">Premium guides. Made to be used.</p>
-  <p>Plutus creates premium guides and digital books on the topics people care about most right now. Every title is carefully researched, beautifully designed and written to be genuinely useful: clear, practical and worth keeping.</p>
-  <div class="panel">
-    <h2>The Universal AI Cookbook (2027 Edition)</h2>
-    <p style="margin:0">100 recipes for Claude, Gemini &amp; ChatGPT. <a href="https://payhip.com/b/6ZL4C">Get the cookbook</a></p>
+  <header>
+    <img src="img/logo.png" alt="Plutus logo">
+    <div class="word">PLUTUS</div>
+    <h1>Calm, premium books that are a pleasure to use</h1>
+    <p class="tag">Puzzles · Easy Spanish · AI</p>
+  </header>
+
+  <div class="book" style="background:var(--sand)">
+    <img src="img/cover-word-search-vol1.jpg" alt="Large Print Word Search: Remember the 60s and 70s, cover">
+    <div>
+      <h2>Large Print Word Search: Remember the 60s &amp; 70s</h2>
+      <p>50 nostalgic puzzles, one per page, extra-large letters, answers included.</p>
+      <div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HW1N85XR">Paperback on Amazon</a></div>
+    </div>
   </div>
+
+  <div class="book" style="background:var(--blush)">
+    <img src="img/cover-easy-spanish-book1.jpg" alt="Easy Spanish Stories for Beginners: Everyday Life, cover">
+    <div>
+      <h2>Easy Spanish Stories for Beginners</h2>
+      <p>20 short A1 stories in Latin American Spanish, with the English under every line.</p>
+      <div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HV31TGYT">Kindle</a>
+        <a class="btn alt" href="https://www.amazon.com/dp/B0HVXLXWDM">Colour paperback</a></div>
+    </div>
+  </div>
+
+  <div class="book" style="background:var(--mist)">
+    <img src="img/cover-ai-cookbook.jpg" alt="The Universal AI Cookbook, cover">
+    <div>
+      <h2>The Universal AI Cookbook</h2>
+      <p>100 prompt recipes for Claude, Gemini and ChatGPT.</p>
+      <div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HVFFZFN5">Kindle</a>
+        <a class="btn alt" href="https://payhip.com/b/6ZL4C">PDF edition</a></div>
+    </div>
+  </div>
+
+  <div class="free">
+    <b>FREE PRINTABLE</b>
+    <h2>10 free large print word search puzzles</h2>
+    <a class="btn" href="bonus/">Download free</a>
+  </div>
+
   <footer>&copy; 2026 Plutus · <a href="privacy.html">Privacy policy</a></footer>
 </main>
 </body>
